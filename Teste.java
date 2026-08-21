@@ -1,5 +1,31 @@
-
 public class Teste{
+public static estudante[] aprovados(estudante[] estudantes){    
+    int quant=0;
+    int i = 0;
+     for (estudante estudante : estudantes) {
+            if (estudante.calculaMedia() >= 6) {
+                quant++;
+            }
+    }       
+        estudante[] aprovados = new estudante[quant];
+
+        for (estudante estudante : estudantes) {
+            if (estudante.calculaMedia() >= 6) {
+                quant++;
+            }
+            if (estudante.calculaMedia() >= 6) {
+                aprovados[i] = estudante;
+                i++;
+            }
+        }
+    if(quant == 0){
+        return null;
+    }
+    else{
+
+        return aprovados;
+    } 
+    }
     public static void main(String[] args) {
 
         // Aqui você pode criar e testar os estudantes
@@ -39,12 +65,5 @@ public class Teste{
         aluno5.insereNotas(5.0);
         aluno5.insereNotas(5.0);
         aluno5.insereNotas(5.0);
-
-        System.out.println(aluno1.getNotas());
-        System.out.println(aluno1.calculaMedia());
-        System.out.println(aluno2.getNotas());
-        System.out.println(aluno2.calculaMedia());
-        System.out.println(aluno3.getNotas());
-        System.out.println(aluno3.calculaMedia());
 }
 }
