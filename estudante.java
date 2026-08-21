@@ -1,41 +1,41 @@
 import java.util.ArrayList;
 
 public class estudante{
-    private ArrayList<double> notas;
-    private string nome;
+    private ArrayList<Double> notas;
+    private String nome;
 
-    public estudante (string nome){
+    public estudante (String nome){
         this.nome = nome;
-        this.notas = new ArrayList<double>();
+        this.notas = new ArrayList<Double>();
     }
-    public string getNome(){
+    public String getNome(){
     return nome;
     }
-    public void setNome(string nome){
+    public void setNome(String nome){
         this.nome=nome;
     }
-    public ArrayList<double> getNotas(){
+    public ArrayList<Double> getNotas(){
         return notas;
     }
-    public void inserenotas(double nota){
-        if(notas.size()<=5){
+    public void insereNotas(Double nota){
+        if(notas.size()<5){
             notas.add(nota);
         }
         else{
-            system.out.println("o aluno já possui 5 notas");
+            System.out.println("o aluno já possui 5 notas");
         }
     }
-    public double calculaMedia(){
-        double soma = 0.0;
-        double media = 0.0;
+    public Double calculaMedia(){
+        Double soma = 0.0;
+        Double media;
         for (int i = 0; i < notas.size(); i++) {
             soma = soma + notas.get(i);
         }
         media = soma/notas.size();   
         return media;
     }
-    public double menorNota(){
-        double menor = notas.get(0);
+    public Double menorNota(){
+        Double menor = notas.get(0);
         for (int i = 0; i < notas.size(); i++) {
             if (menor > notas.get(i)){
                 menor = notas.get(i);
