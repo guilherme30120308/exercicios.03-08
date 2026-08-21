@@ -65,5 +65,16 @@ public static estudante[] aprovados(estudante[] estudantes){
         aluno5.insereNotas(5.0);
         aluno5.insereNotas(5.0);
         aluno5.insereNotas(5.0);
+        estudante[] estudantes = {aluno1, aluno2, aluno3, aluno4, aluno5};
+        estudante[] resultado = aprovados(estudantes);
+       if(resultado==null){
+        System.out.println("nenhum estudante aprovado");
+       }
+       else{
+        System.out.println("estudantes aprovados: ");
+        for (estudante Resultado : resultado) {
+            System.out.println(Resultado.getNome());
+        }
+       } 
 }
 }
